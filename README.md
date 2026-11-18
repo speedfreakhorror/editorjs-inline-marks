@@ -5,7 +5,7 @@ Inline tools for Editor.js: Underline, Strikethrough, Superscript, Subscript, Hi
 ## Install
 
 ```
-npm i github:Speedfreakhorror-Official/editorjs-inline-marks
+npm i github:speedfreakhorror/editorjs-inline-marks
 ```
 
 Import the tools and the stylesheet:
