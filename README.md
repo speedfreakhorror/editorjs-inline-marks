@@ -2,6 +2,8 @@
 
 Inline tools for Editor.js: Underline, Strikethrough, Superscript, Subscript, Highlight and Inline code. Each one wraps the selection in its tag, or takes it off again when the selection is already inside one.
 
+![editorjs-inline-marks in Editor.js](screenshot.png)
+
 ## Install
 
 ```

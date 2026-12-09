@@ -1,6 +1,6 @@
 {
   "name": "editorjs-inline-marks",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Underline, strikethrough, superscript, subscript, highlight and inline code tools for Editor.js.",
   "private": false,
   "license": "MIT",
